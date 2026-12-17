@@ -61,7 +61,7 @@ A curated list of known Frontier Smart radio devices. The name can be split up i
 - `FS2026-0500-0041`: Roberts Stream 93i
 - `FS2026-0500-0047`: Medion Life E85006 (MD 86185)
 - `FS2026-0500-0050`: Medion Life P85040 (MD 86988)
-- `FS2026-0500-0052`: Technisat DigitRadio 580
+- `FS2026-0500-0052`: Argon Audio iNet3+
 - `FS2026-0500-0058`: Soundmaster IR3000DAB
 - `FS2026-0500-0067`: Hama DIR3100
 - `FS2026-0500-0072`: Noxon iRadio 410
